@@ -1,0 +1,9 @@
+- id: ai-review
+  name: AI Code Review
+  entry: ai-review
+  language: python
+  pass_filenames: false
+  always_run: true
+  description: "AI-powered code review using OpenAI API with function calling"
+  require_serial: true
+  minimum_pre_commit_version: "2.9.0"
